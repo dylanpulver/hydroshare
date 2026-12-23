@@ -103,7 +103,7 @@ export class Filter {
   }
 
   clear() {
-    this._clear ? this._clear() : (this.value = this.type === EnumFilterTypes.RANGE ? INITIAL_RANGE : null);
+    this._clear ? this._clear() : (this.value = this.type === EnumFilterTypes.RANGE ? [...INITIAL_RANGE] : null);
     this.disable();
   }
 

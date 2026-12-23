@@ -21,9 +21,9 @@ export default class SearchResults extends Model {
 
   static state(): ISearchResultsState {
     return {
-      publicationYear: INITIAL_RANGE,
-      dataCoverage: INITIAL_RANGE,
-      creationDate: INITIAL_RANGE,
+      publicationYear: [...INITIAL_RANGE],
+      dataCoverage: [...INITIAL_RANGE],
+      creationDate: [...INITIAL_RANGE],
       panels: [],
     };
   }

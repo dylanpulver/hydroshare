@@ -557,7 +557,7 @@ class CdSearchResults extends Vue {
       },
       clear: () => {
         SearchResults.commit((state) => {
-          state.creationDate = INITIAL_RANGE;
+          state.creationDate = [...INITIAL_RANGE];
         });
       },
     }),
@@ -579,7 +579,7 @@ class CdSearchResults extends Vue {
       },
       clear: () => {
         SearchResults.commit((state) => {
-          state.publicationYear = INITIAL_RANGE;
+          state.publicationYear = [...INITIAL_RANGE];
         });
       },
     }),
